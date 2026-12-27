@@ -1,0 +1,64 @@
+{
+  "H1_calibration_failure_gate_pass": false,
+  "H1_n_drugs": 0,
+  "H1_per_drug": [
+    {
+      "drug": "INH",
+      "slope": 1.0352923718869103,
+      "intercept": 0.07341825132735584,
+      "auroc_country": 0.9307486799123963,
+      "auroc_random": 0.9415596637836634,
+      "auroc_drop": 0.01081098387126711,
+      "miscalibrated": false,
+      "counts_toward_gate": false
+    },
+    {
+      "drug": "RIF",
+      "slope": 1.042136307838357,
+      "intercept": -0.029936273861932882,
+      "auroc_country": 0.9191438431337363,
+      "auroc_random": 0.935794669370412,
+      "auroc_drop": 0.016650826236675687,
+      "miscalibrated": false,
+      "counts_toward_gate": false
+    },
+    {
+      "drug": "EMB",
+      "slope": 1.0065623677911424,
+      "intercept": 0.2525371160763865,
+      "auroc_country": 0.8455193562050918,
+      "auroc_random": 0.8754421784452106,
+      "auroc_drop": 0.029922822240118774,
+      "miscalibrated": false,
+      "counts_toward_gate": false
+    },
+    {
+      "drug": "LEV",
+      "slope": 1.0219323870095143,
+      "intercept": 0.11582837537712998,
+      "auroc_country": 0.8598996111661354,
+      "auroc_random": 0.8860622549494725,
+      "auroc_drop": 0.026162643783337103,
+      "miscalibrated": false,
+      "counts_toward_gate": false
+    },
+    {
+      "drug": "ETH",
+      "slope": 0.965425644273263,
+      "intercept": 0.003833548052780983,
+      "auroc_country": 0.7981626881713946,
+      "auroc_random": 0.8339589358050186,
+      "auroc_drop": 0.03579624763362399,
+      "miscalibrated": false,
+      "counts_toward_gate": false
+    }
+  ],
+  "H3_recalibration_gate_pass": true,
+  "H3_drugs": [
+    "EMB",
+    "ETH",
+    "INH",
+    "LEV",
+    "RIF"
+  ]
+}
